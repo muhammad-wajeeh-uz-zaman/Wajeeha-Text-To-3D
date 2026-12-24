@@ -1,0 +1,46 @@
+{
+  "what": "Anti Air Craft Gun",
+  "look": "Anti Air Craft Gun with two barrels in green color.",
+  "text": "Anti Air Craft Gun\n\nAnti Air Craft Gun with two barrels in green color.",
+  "form": "parts",
+  "header": "{\"task\":\"generate\",\"lang\":\"sand3d\",\"version\":\"1.x.x\",\"form\":\"parts\",\"joints\":false}",
+  "title": "Anti Air Craft Gun",
+  "size": "2B",
+  "model": "dust-research-v1-2b",
+  "joints": false,
+  "created": "2026-12-22 16:16:23",
+  "files": {
+    "glb": "model.glb",
+    "obj": "model.obj",
+    "stl": "model.stl"
+  },
+  "frames": [
+    "model_f00.png",
+    "model_f01.png",
+    "model_f02.png",
+    "model_f03.png",
+    "model_f04.png",
+    "model_f05.png",
+    "model_f06.png",
+    "model_f07.png",
+    "model_f08.png",
+    "model_f09.png",
+    "model_f10.png",
+    "model_f11.png"
+  ],
+  "dims": [
+    144.0,
+    922.0,
+    192.0
+  ],
+  "vertices": 4380,
+  "faces": 3642,
+  "engine": "workbench",
+  "llm": {
+    "tokens": 1879,
+    "seconds": 133.88574695587158,
+    "tok_per_s": 14.084664017424265,
+    "finish": "stop",
+    "cancelled": false
+  }
+}

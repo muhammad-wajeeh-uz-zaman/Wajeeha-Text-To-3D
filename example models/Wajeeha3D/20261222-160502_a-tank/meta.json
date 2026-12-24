@@ -1,0 +1,46 @@
+{
+  "what": "A Tank",
+  "look": "A war tank with long muzzle rotating in on the turn table.",
+  "text": "A Tank\n\nA war tank with long muzzle rotating in on the turn table.",
+  "form": "parts",
+  "header": "{\"task\":\"generate\",\"lang\":\"sand3d\",\"version\":\"1.x.x\",\"form\":\"parts\",\"joints\":false}",
+  "title": "A Tank",
+  "size": "2B",
+  "model": "dust-research-v1-2b",
+  "joints": false,
+  "created": "2026-12-22 16:07:12",
+  "files": {
+    "glb": "model.glb",
+    "obj": "model.obj",
+    "stl": "model.stl"
+  },
+  "frames": [
+    "model_f00.png",
+    "model_f01.png",
+    "model_f02.png",
+    "model_f03.png",
+    "model_f04.png",
+    "model_f05.png",
+    "model_f06.png",
+    "model_f07.png",
+    "model_f08.png",
+    "model_f09.png",
+    "model_f10.png",
+    "model_f11.png"
+  ],
+  "dims": [
+    2900.0,
+    6785.0,
+    3590.0
+  ],
+  "vertices": 5112,
+  "faces": 3541,
+  "engine": "workbench",
+  "llm": {
+    "tokens": 1770,
+    "seconds": 124.9192852973938,
+    "tok_per_s": 14.228118561353146,
+    "finish": "stop",
+    "cancelled": false
+  }
+}

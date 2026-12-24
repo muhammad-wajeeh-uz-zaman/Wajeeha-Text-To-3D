@@ -1,0 +1,46 @@
+{
+  "what": "A Jeep",
+  "look": "A jeep rotating in on the turn table.",
+  "text": "A Jeep\n\nA jeep rotating in on the turn table.",
+  "form": "parts",
+  "header": "{\"task\":\"generate\",\"lang\":\"sand3d\",\"version\":\"1.x.x\",\"form\":\"parts\",\"joints\":false}",
+  "title": "A Jeep",
+  "size": "2B",
+  "model": "dust-research-v1-2b",
+  "joints": false,
+  "created": "2026-12-22 16:02:14",
+  "files": {
+    "glb": "model.glb",
+    "obj": "model.obj",
+    "stl": "model.stl"
+  },
+  "frames": [
+    "model_f00.png",
+    "model_f01.png",
+    "model_f02.png",
+    "model_f03.png",
+    "model_f04.png",
+    "model_f05.png",
+    "model_f06.png",
+    "model_f07.png",
+    "model_f08.png",
+    "model_f09.png",
+    "model_f10.png",
+    "model_f11.png"
+  ],
+  "dims": [
+    2050.0,
+    3050.0,
+    1575.0
+  ],
+  "vertices": 37544,
+  "faces": 34933,
+  "engine": "workbench",
+  "llm": {
+    "tokens": 3839,
+    "seconds": 281.1856019496918,
+    "tok_per_s": 13.734846788153629,
+    "finish": "stop",
+    "cancelled": false
+  }
+}
