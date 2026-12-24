@@ -1,0 +1,51 @@
+{
+  "mode": "image",
+  "image_type": "One photo",
+  "what": "",
+  "look": "",
+  "text": "",
+  "form": "parts",
+  "header": "{\"task\":\"generate\",\"lang\":\"sand3d\",\"version\":\"1.x.x\",\"form\":\"parts\",\"joints\":false}",
+  "title": "A Van",
+  "size": "2B",
+  "model": "dust-research-v1-2b",
+  "joints": false,
+  "images": [
+    "input_1.png"
+  ],
+  "created": "2026-12-24 13:36:35",
+  "files": {
+    "glb": "model.glb",
+    "obj": "model.obj",
+    "stl": "model.stl"
+  },
+  "frames": [
+    "model_f00.png",
+    "model_f01.png",
+    "model_f02.png",
+    "model_f03.png",
+    "model_f04.png",
+    "model_f05.png",
+    "model_f06.png",
+    "model_f07.png",
+    "model_f08.png",
+    "model_f09.png",
+    "model_f10.png",
+    "model_f11.png"
+  ],
+  "dims": [
+    2634.0,
+    4035.0,
+    2355.0
+  ],
+  "vertices": 24740,
+  "faces": 22336,
+  "engine": "workbench",
+  "llm": {
+    "tokens": 3275,
+    "seconds": 234.32197785377502,
+    "tok_per_s": 14.176212331927111,
+    "finish": "stop",
+    "cancelled": false
+  }
+}
