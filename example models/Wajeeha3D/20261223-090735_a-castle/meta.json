@@ -1,0 +1,46 @@
+{
+  "what": "A castle",
+  "look": "A castle with 4 watch towers and a flag on each watch tower.",
+  "text": "A castle\n\nA castle with 4 watch towers and a flag on each watch tower.",
+  "form": "parts",
+  "header": "{\"task\":\"generate\",\"lang\":\"sand3d\",\"version\":\"1.x.x\",\"form\":\"parts\",\"joints\":false}",
+  "title": "A castle",
+  "size": "2B",
+  "model": "dust-research-v1-2b",
+  "joints": false,
+  "created": "2026-12-23 09:08:55",
+  "files": {
+    "glb": "model.glb",
+    "obj": "model.obj",
+    "stl": "model.stl"
+  },
+  "frames": [
+    "model_f00.png",
+    "model_f01.png",
+    "model_f02.png",
+    "model_f03.png",
+    "model_f04.png",
+    "model_f05.png",
+    "model_f06.png",
+    "model_f07.png",
+    "model_f08.png",
+    "model_f09.png",
+    "model_f10.png",
+    "model_f11.png"
+  ],
+  "dims": [
+    1986.5,
+    2048.25,
+    1880.0
+  ],
+  "vertices": 3168,
+  "faces": 3166,
+  "engine": "workbench",
+  "llm": {
+    "tokens": 1099,
+    "seconds": 75.99265360832214,
+    "tok_per_s": 14.54896705725882,
+    "finish": "stop",
+    "cancelled": false
+  }
+}

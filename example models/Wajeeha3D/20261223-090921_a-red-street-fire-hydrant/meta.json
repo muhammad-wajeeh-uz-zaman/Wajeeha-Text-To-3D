@@ -1,0 +1,46 @@
+{
+  "what": "A red street fire hydrant.",
+  "look": "A short cylindrical barrel on a wide base, a domed cap with a bolt on top and two side outlet nozzles with caps.",
+  "text": "A red street fire hydrant.\n\nA short cylindrical barrel on a wide base, a domed cap with a bolt on top and two side outlet nozzles with caps.",
+  "form": "parts",
+  "header": "{\"task\":\"generate\",\"lang\":\"sand3d\",\"version\":\"1.x.x\",\"form\":\"parts\",\"joints\":false}",
+  "title": "A red street fire hydrant.",
+  "size": "2B",
+  "model": "dust-research-v1-2b",
+  "joints": false,
+  "created": "2026-12-23 09:10:51",
+  "files": {
+    "glb": "model.glb",
+    "obj": "model.obj",
+    "stl": "model.stl"
+  },
+  "frames": [
+    "model_f00.png",
+    "model_f01.png",
+    "model_f02.png",
+    "model_f03.png",
+    "model_f04.png",
+    "model_f05.png",
+    "model_f06.png",
+    "model_f07.png",
+    "model_f08.png",
+    "model_f09.png",
+    "model_f10.png",
+    "model_f11.png"
+  ],
+  "dims": [
+    458.0,
+    420.0,
+    505.0
+  ],
+  "vertices": 5379,
+  "faces": 5076,
+  "engine": "workbench",
+  "llm": {
+    "tokens": 1247,
+    "seconds": 86.27961349487305,
+    "tok_per_s": 14.567740268101106,
+    "finish": "stop",
+    "cancelled": false
+  }
+}

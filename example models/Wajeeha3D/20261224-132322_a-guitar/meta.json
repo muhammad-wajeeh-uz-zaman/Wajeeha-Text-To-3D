@@ -1,0 +1,51 @@
+{
+  "mode": "image",
+  "image_type": "One photo",
+  "what": "",
+  "look": "",
+  "text": "",
+  "form": "parts",
+  "header": "{\"task\":\"generate\",\"lang\":\"sand3d\",\"version\":\"1.x.x\",\"form\":\"parts\",\"joints\":false}",
+  "title": "A Guitar",
+  "size": "2B",
+  "model": "dust-research-v1-2b",
+  "joints": false,
+  "images": [
+    "input_1.png"
+  ],
+  "created": "2026-12-24 13:25:45",
+  "files": {
+    "glb": "model.glb",
+    "obj": "model.obj",
+    "stl": "model.stl"
+  },
+  "frames": [
+    "model_f00.png",
+    "model_f01.png",
+    "model_f02.png",
+    "model_f03.png",
+    "model_f04.png",
+    "model_f05.png",
+    "model_f06.png",
+    "model_f07.png",
+    "model_f08.png",
+    "model_f09.png",
+    "model_f10.png",
+    "model_f11.png"
+  ],
+  "dims": [
+    410.618,
+    854.0,
+    285.0
+  ],
+  "vertices": 5081,
+  "faces": 4121,
+  "engine": "workbench",
+  "llm": {
+    "tokens": 1734,
+    "seconds": 128.2471776008606,
+    "tok_per_s": 14.202757086387537,
+    "finish": "stop",
+    "cancelled": false
+  }
+}

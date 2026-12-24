@@ -1,0 +1,46 @@
+{
+  "what": "A medieval stone watchtower.",
+  "look": "A tall round tower with a crenellated top, a pointed wooden door, narrow arrow-slit windows and a conical roof.",
+  "text": "A medieval stone watchtower.\n\nA tall round tower with a crenellated top, a pointed wooden door, narrow arrow-slit windows and a conical roof.",
+  "form": "parts",
+  "header": "{\"task\":\"generate\",\"lang\":\"sand3d\",\"version\":\"1.x.x\",\"form\":\"parts\",\"joints\":false}",
+  "title": "A medieval stone watchtower.",
+  "size": "2B",
+  "model": "dust-research-v1-2b",
+  "joints": false,
+  "created": "2026-12-23 09:06:00",
+  "files": {
+    "glb": "model.glb",
+    "obj": "model.obj",
+    "stl": "model.stl"
+  },
+  "frames": [
+    "model_f00.png",
+    "model_f01.png",
+    "model_f02.png",
+    "model_f03.png",
+    "model_f04.png",
+    "model_f05.png",
+    "model_f06.png",
+    "model_f07.png",
+    "model_f08.png",
+    "model_f09.png",
+    "model_f10.png",
+    "model_f11.png"
+  ],
+  "dims": [
+    1380.0,
+    1360.0,
+    2150.0
+  ],
+  "vertices": 2517,
+  "faces": 2603,
+  "engine": "workbench",
+  "llm": {
+    "tokens": 1732,
+    "seconds": 131.08066391944885,
+    "tok_per_s": 14.190256143092766,
+    "finish": "stop",
+    "cancelled": false
+  }
+}
